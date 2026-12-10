@@ -1,0 +1,6 @@
+{
+  "name": "Smart Inventory Management System",
+  "description": "Campus stationery inventory, stock movement tracking, and low-stock alert dashboard for the Department of Computer Engineering and Applications, GLA University.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
